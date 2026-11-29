@@ -4,6 +4,7 @@ linkedin-banner.html
 node_modules/
 package.json
 package-lock.json
+gantt/
 
 # Ignore all poster files except the ones used in the site
 posters/*
