@@ -49,7 +49,7 @@
       --border: #D8DEE9;
       --text:   #3B4252;
       --muted:  #4C566A;
-      --card:   #ECEFF4;
+      --card:   #F8F9FB;
       --radius: 10px;
       --shadow: 0 2px 12px rgba(46,52,64,.10);
     }
@@ -111,7 +111,7 @@
     .hero-stats {
       display: flex; gap: 0; justify-content: center;
       margin: 0 auto 2rem; max-width: 500px;
-      border: 1px solid #4C566A; border-radius: 10px; overflow: hidden;
+      border: 1px solid #4C566A; border-radius: 0; overflow: hidden;
     }
     .hero-stat {
       flex: 1; padding: .75rem .5rem; text-align: center;
@@ -124,11 +124,11 @@
     .pill {
       background: #3B4252; border: 1px solid #4C566A;
       color: #D8DEE9; padding: .35rem .9rem;
-      border-radius: 20px; font-size: .8rem; font-weight: 500;
+      border-radius: 0; font-size: .8rem; font-weight: 500;
     }
     .hero-cta { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
     .btn {
-      padding: .65rem 1.6rem; border-radius: 6px; font-size: .88rem;
+      padding: .65rem 1.6rem; border-radius: 0; font-size: .88rem;
       font-weight: 600; cursor: pointer; transition: all .2s; display: inline-block;
     }
     .btn-primary { background: #88C0D0; color: #2E3440; border: none; }
@@ -151,21 +151,20 @@
     .section-divider {
       width: 48px; height: 3px;
       background: linear-gradient(90deg, var(--teal), var(--blue));
-      border-radius: 2px; margin: .7rem auto 0;
+      border-radius: 0; margin: .7rem auto 0;
     }
 
     /* ── About ────────────────────────────────────────────────── */
-    #about { background: #E5E9F0; }
     .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
     .about-text p { color: var(--text); margin-bottom: 1rem; font-size: .97rem; }
     .contact-card {
-      background: var(--light); border-radius: var(--radius); padding: 1.8rem;
+      background: var(--light); border-radius: 0; padding: 1.8rem;
       border: 1px solid var(--border);
     }
     .contact-card h3 { font-size: 1rem; font-weight: 600; color: var(--navy); margin-bottom: 1.2rem; }
     .contact-item { display: flex; align-items: center; gap: .75rem; margin-bottom: .75rem; font-size: .9rem; color: var(--text); }
     .contact-icon { flex-shrink: 0; color: var(--muted); }
-    .scholar-stats { display: flex; gap: 0; margin-top: 1.2rem; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; }
+    .scholar-stats { display: flex; gap: 0; margin-top: 1.2rem; border: 1px solid var(--border); border-radius: 0; overflow: hidden; }
     .scholar-stat { flex: 1; text-align: center; padding: .6rem .4rem; border-right: 1px solid var(--border); }
     .scholar-stat:last-child { border-right: none; }
     .scholar-stat-num { font-size: 1.1rem; font-weight: 700; color: var(--navy); line-height: 1; }
@@ -174,7 +173,7 @@
     .social-links { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin-top: 1.2rem; }
     .social-btn {
       display: flex; align-items: center; justify-content: center; gap: .4rem;
-      padding: .4rem .5rem; border-radius: 6px;
+      padding: .4rem .5rem; border-radius: 0;
       background: #ECEFF4; border: 1px solid var(--border);
       font-size: .8rem; font-weight: 500; color: var(--navy);
       transition: all .2s; white-space: nowrap;
@@ -182,7 +181,6 @@
     .social-btn:hover { border-color: var(--teal); color: var(--teal); text-decoration: none; }
 
     /* ── Experience / Timeline ────────────────────────────────── */
-    #experience { background: #ECEFF4; }
     .timeline { position: relative; }
     .timeline::before {
       content: ''; position: absolute; left: 22px; top: 6px; bottom: 6px;
@@ -206,17 +204,16 @@
     .tl-body li { margin-bottom: .25rem; }
     .tl-tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .75rem; }
     .tag {
-      font-size: .73rem; padding: .2rem .6rem; border-radius: 4px;
+      font-size: .73rem; padding: .2rem .6rem; border-radius: 0;
       background: var(--light); color: var(--teal); font-weight: 500;
       border: 1px solid #88C0D0;
     }
 
     /* ── Publications ─────────────────────────────────────────── */
-    #publications { background: #E5E9F0; }
     .pub-controls { display: flex; flex-direction: column; gap: 1rem; align-items: center; margin-bottom: 2rem; }
     .pub-filters { display: flex; gap: .5rem; flex-wrap: wrap; justify-content: center; }
     .filter-btn {
-      padding: .35rem .9rem; border-radius: 20px; font-size: .8rem; font-weight: 500;
+      padding: .35rem .9rem; border-radius: 0; font-size: .8rem; font-weight: 500;
       cursor: pointer; border: 1.5px solid var(--border); background: #ECEFF4;
       color: var(--muted); transition: all .2s;
     }
@@ -225,7 +222,7 @@
     }
     .pub-search {
       width: 100%; max-width: 420px;
-      padding: .5rem 1rem; border-radius: 20px;
+      padding: .5rem 1rem; border-radius: 0;
       border: 1.5px solid var(--border); background: #ECEFF4;
       font-size: .88rem; color: var(--navy); outline: none;
       transition: border-color .2s; font-family: inherit;
@@ -238,21 +235,21 @@
     .pub-toggle {
       display: block; margin: 1.2rem auto 0;
       background: none; border: 1px solid var(--border);
-      border-radius: 6px; padding: .5rem 1.4rem;
+      border-radius: 0; padding: .5rem 1.4rem;
       font-size: .88rem; color: var(--blue); cursor: pointer;
       transition: border-color .2s, color .2s;
     }
     .pub-toggle:hover { border-color: var(--blue); color: var(--navy); }
     .pub-card {
       background: var(--card); border: 1px solid var(--border);
-      border-radius: var(--radius); padding: 1.3rem 1.5rem;
+      border-radius: 0; padding: 1.3rem 1.5rem;
       box-shadow: var(--shadow); transition: box-shadow .2s;
     }
     .pub-card:hover { box-shadow: 0 4px 20px rgba(0,0,0,.12); }
     .pub-meta { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; margin-bottom: .4rem; }
     .pub-year {
       background: var(--navy); color: #fff; padding: .15rem .5rem;
-      border-radius: 4px; font-size: .72rem; font-weight: 600;
+      border-radius: 0; font-size: .72rem; font-weight: 600;
     }
     .pub-journal { font-size: .8rem; font-weight: 500; color: var(--muted); font-style: italic; }
     .pub-title { font-size: .97rem; font-weight: 600; color: var(--navy); margin-bottom: .5rem; line-height: 1.4; }
@@ -267,11 +264,11 @@
     .cite-badge {
       font-size: .72rem; font-weight: 600;
       color: var(--muted); background: #D8DEE9;
-      padding: .15rem .5rem; border-radius: 4px;
+      padding: .15rem .5rem; border-radius: 0;
       white-space: nowrap;
     }
     .pub-type {
-      font-size: .72rem; padding: .15rem .5rem; border-radius: 4px;
+      font-size: .72rem; padding: .15rem .5rem; border-radius: 0;
       font-weight: 500;
     }
     .type-original { background: rgba(136,192,208,.2); color: #5E81AC; }
@@ -280,7 +277,6 @@
     .type-case { background: rgba(180,142,173,.2); color: #7a5470; }
 
     /* ── Posters ─────────────────────────────────────────────── */
-    #posters { background: #ECEFF4; }
     .posters-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -288,7 +284,7 @@
     }
     .poster-card {
       background: var(--card); border: 1px solid var(--border);
-      border-radius: var(--radius); overflow: hidden;
+      border-radius: 0; overflow: hidden;
       box-shadow: var(--shadow); transition: all .2s;
     }
     .poster-card:hover { transform: translateY(-2px); box-shadow: 0 6px 24px rgba(0,0,0,.12); }
@@ -307,16 +303,22 @@
       display: inline-flex; align-items: center; gap: .3rem;
       font-size: .8rem; font-weight: 500; color: var(--blue);
     }
-    .poster-download:hover { color: var(--teal); text-decoration: none; }
+    .poster-card a.poster-download {
+      display: inline-flex; align-items: center; gap: .45rem;
+      background: transparent; overflow: visible;
+      border: 1px solid var(--blue); color: var(--blue);
+      padding: .4rem .85rem; font-size: .78rem; font-weight: 600;
+      letter-spacing: .02em; transition: background .2s, color .2s;
+    }
+    .poster-card a.poster-download:hover { background: var(--blue); color: #ECEFF4; text-decoration: none; }
 
     /* ── Software / Projects ──────────────────────────────────── */
-    #software { background: #E5E9F0; }
     .project-list { display: flex; flex-direction: column; gap: .75rem; }
     .project-row {
       display: grid; grid-template-columns: 1fr auto;
       align-items: center; gap: 1rem;
       background: var(--card); border: 1px solid var(--border);
-      border-radius: var(--radius); padding: 1rem 1.3rem;
+      border-radius: 0; padding: 1rem 1.3rem;
       box-shadow: var(--shadow); transition: border-color .2s;
     }
     .project-row:hover { border-color: var(--teal); }
@@ -324,7 +326,7 @@
     .project-row-info p { font-size: .85rem; color: var(--muted); margin: 0; }
     .project-row-links { display: flex; gap: .6rem; flex-shrink: 0; flex-wrap: wrap; justify-content: flex-end; }
     .project-lang {
-      font-size: .72rem; padding: .15rem .55rem; border-radius: 4px;
+      font-size: .72rem; padding: .15rem .55rem; border-radius: 0;
       background: rgba(235,203,139,.25); color: #7d6030; font-weight: 600; border: 1px solid rgba(235,203,139,.6);
       align-self: flex-start;
     }
@@ -337,18 +339,17 @@
     .software-footer { text-align: center; margin-top: 1.5rem; font-size: .88rem; color: var(--muted); }
 
     /* ── Articles ─────────────────────────────────────────────── */
-    #articles { background: #ECEFF4; }
     .articles-list { display: flex; flex-direction: column; gap: .8rem; }
     .article-item {
       display: flex; align-items: flex-start; gap: 1rem;
       padding: 1rem 1.2rem; border: 1px solid var(--border);
-      border-radius: var(--radius); background: var(--card);
+      border-radius: 0; background: var(--card);
       transition: border-color .2s;
     }
     .article-item:hover { border-color: var(--teal); }
     .article-year-badge {
       font-size: .75rem; font-weight: 700; color: var(--muted);
-      background: #D8DEE9; padding: .3rem .6rem; border-radius: 4px;
+      background: #D8DEE9; padding: .3rem .6rem; border-radius: 0;
       white-space: nowrap; align-self: flex-start; margin-top: .1rem;
     }
     .article-body { flex: 1; }
@@ -357,15 +358,13 @@
 
     /* ── Awards & Certs ───────────────────────────────────────── */
     /* ── Presentations ───────────────────────────────────────── */
-    #presentations { background: #E5E9F0; }
     .pres-award {
       display: inline-block; margin-left: .5rem;
-      font-size: .72rem; padding: .1rem .5rem; border-radius: 4px;
+      font-size: .72rem; padding: .1rem .5rem; border-radius: 0;
       background: rgba(163,190,140,.25); color: #4a6741;
       font-weight: 600; vertical-align: middle;
     }
 
-    #awards { background: #E5E9F0; }
     .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
     .two-col h3 { font-size: .8rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .07em; margin-bottom: 1rem; }
     .plain-list { list-style: none; }
@@ -393,19 +392,16 @@
     }
     .cv-download-btn {
       display: flex; align-items: center; gap: .5rem;
-      background: var(--navy); color: var(--teal);
-      border: 1px solid var(--teal); border-radius: 8px;
+      background: var(--blue); color: #ECEFF4;
+      border: 1px solid var(--blue); border-radius: 0;
       padding: .6rem 1.1rem; font-size: .83rem; font-weight: 600;
       cursor: pointer; text-decoration: none;
-      box-shadow: 0 2px 12px rgba(46,52,64,.25);
+      box-shadow: 0 2px 10px rgba(46,52,64,.15);
       transition: background .2s, color .2s;
     }
-    .cv-download-btn:hover { background: var(--teal); color: var(--navy); }
-    .cv-download-btn.lite {
-      font-size: .83rem; padding: .6rem 1.1rem;
-      background: var(--navy); color: var(--teal);
-    }
-    .cv-download-btn.lite:hover { background: var(--teal); color: var(--navy); }
+    .cv-download-btn:hover { background: #4C6F96; border-color: #4C6F96; color: #ECEFF4; text-decoration: none; }
+    .cv-download-btn.lite { background: #F8F9FB; color: var(--blue); }
+    .cv-download-btn.lite:hover { background: var(--blue); color: #ECEFF4; }
 
     /* ── Footer ───────────────────────────────────────────────── */
     footer {
@@ -422,7 +418,7 @@
     }
     .nav-hamburger span {
       display: block; width: 22px; height: 2px;
-      background: rgba(216,222,233,.85); border-radius: 2px;
+      background: rgba(216,222,233,.85); border-radius: 0;
       transition: all .25s;
     }
     .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
@@ -447,6 +443,45 @@
       .about-grid, .two-col { grid-template-columns: 1fr; }
       nav .nav-links { display: none; }
       .nav-hamburger { display: flex; }
+    }
+    /* ── Layout: one background, thin dividers ───────────────── */
+    section:not(#hero) { background: #ECEFF4; padding: 0 1.5rem; }
+    section:not(#hero) > .container { padding: 6.5rem 0; border-top: 1px solid var(--border); }
+    #about > .container { border-top: 0; }
+
+    /* ── Publications grouped by year (compact rows) ─────────── */
+    .pub-list { gap: 0; }
+    .pub-year-block {
+      display: grid; grid-template-columns: 5rem 1fr; column-gap: 1.5rem;
+      padding: 1.2rem 0; border-top: 1px solid var(--border);
+    }
+    .pub-year-block:first-child { border-top: 0; }
+    .pub-year-block > h3 {
+      grid-column: 1; grid-row: 1 / span 50; align-self: start;
+      font-size: 1.4rem; font-weight: 700; color: var(--blue); line-height: 1; padding-top: .65rem;
+    }
+    .pub-card {
+      grid-column: 2; background: none; border: 0; box-shadow: none;
+      padding: .65rem 0; display: grid; grid-template-columns: auto 1fr; column-gap: .9rem; align-items: center;
+    }
+    .pub-card:hover { box-shadow: none; }
+    .pub-card + .pub-card { border-top: 1px dashed var(--border); }
+    .pub-title { grid-column: 1 / -1; order: 1; margin-bottom: .2rem; font-size: .95rem; }
+    .pub-authors {
+      grid-column: 1 / -1; order: 2; margin-bottom: .3rem; font-size: .8rem;
+      display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden;
+    }
+    .pub-card:hover .pub-authors { -webkit-line-clamp: unset; }
+    .pub-meta { order: 3; margin: 0; }
+    .pub-meta .pub-year { display: none; }
+    .pub-footer { order: 4; }
+    .pub-list.collapsed .pub-year-block .pub-card:nth-child(n+4) { display: grid; }
+    .pub-list.collapsed .pub-year-block:nth-child(n+3) { display: none; }
+    @media (max-width: 700px) {
+      .pub-year-block { grid-template-columns: 1fr; }
+      .pub-year-block > h3 { grid-row: auto; padding: 0 0 .3rem; }
+      .pub-card { grid-column: 1; }
+      section:not(#hero) > .container { padding: 4rem 0; }
     }
   </style>
 </head>
@@ -1003,7 +1038,7 @@
           <div class="poster-conference">INSPIRED 2025 · Chicago, USA</div>
           <div class="poster-title">Ten Years of CAR-T Cell Therapy: Real-world Experience from the Belgian Cohort</div>
           <div class="poster-meta">Retrospective analysis of all pediatric BCP-ALL patients treated with CAR-T cell therapy in Belgium between 2015 and 2025</div>
-          <a class="poster-download" href="posters/poster_cart.pdf" download>Download PDF &darr;</a>
+          <a class="poster-download" href="posters/poster_cart.pdf" download><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Download PDF</a>
         </div>
       </div>
 
@@ -1015,7 +1050,7 @@
           <div class="poster-conference">CCLS 2025 · Budapest, Hungary</div>
           <div class="poster-title">Fatal HLH as a Complication of Secondary Histiocytic Sarcoma Treated with Trametinib and Chemotherapy</div>
           <div class="poster-meta">Case report: 5-year-old girl with T-ALL developing necrotizing pleuropneumonia and HLH secondary to histiocytic sarcoma sharing the same TCR rearrangement</div>
-          <a class="poster-download" href="posters/poster_hlh_sarcoma.pdf" download>Download PDF &darr;</a>
+          <a class="poster-download" href="posters/poster_hlh_sarcoma.pdf" download><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Download PDF</a>
         </div>
       </div>
 
@@ -1027,7 +1062,7 @@
           <div class="poster-conference">eBMT 2026 · Madrid, Spain</div>
           <div class="poster-title">Mycobacterium abscessus as a Complication of Immunosuppression after Allogeneic Stem Cell Transplantation for Congenital Neutropenia</div>
           <div class="poster-meta">Case report: 3-year-old boy with CSF3R mutation, post-alloSCT disseminated M. abscessus infection with pulmonary GvHD</div>
-          <a class="poster-download" href="posters/poster_mycobacterium.pdf" download>Download PDF &darr;</a>
+          <a class="poster-download" href="posters/poster_mycobacterium.pdf" download><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Download PDF</a>
         </div>
       </div>
 
@@ -1039,7 +1074,7 @@
         <div class="poster-info">
           <div class="poster-conference">SIOP 2019 · Lyon, France</div>
           <div class="poster-title">Minimally-Invasive Classification of Pediatric Solid Tumors Using Reduced Representation Bisulfite Sequencing of Cell-free DNA: A Proof-of-Principle Study</div>
-          <a class="poster-download" href="posters/2019_SIOP.pdf" download>Download PDF &darr;</a>
+          <a class="poster-download" href="posters/2019_SIOP.pdf" download><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Download PDF</a>
         </div>
       </div>
 
@@ -1365,6 +1400,27 @@
   });
 
   pubSearch.addEventListener('input', applyFilters);
+
+  // Group publication cards by year
+  (function () {
+    const list = document.getElementById('pubList');
+    const blocks = {};
+    [...list.querySelectorAll('.pub-card')].forEach(card => {
+      const y = card.querySelector('.pub-year').textContent.trim();
+      if (!blocks[y]) {
+        const b = document.createElement('div');
+        b.className = 'pub-year-block';
+        b.innerHTML = '<h3>' + y + '</h3>';
+        list.appendChild(b); blocks[y] = b;
+      }
+      blocks[y].appendChild(card);
+    });
+    const updateBlocks = () => Object.values(blocks).forEach(b => {
+      b.style.display = [...b.querySelectorAll('.pub-card')].some(c => c.style.display !== 'none') ? '' : 'none';
+    });
+    document.getElementById('pubSearch').addEventListener('input', updateBlocks);
+    document.querySelectorAll('.filter-btn').forEach(b => b.addEventListener('click', updateBlocks));
+  })();
 
   // Publication collapse toggle
   const pubList   = document.getElementById('pubList');
