@@ -53,7 +53,8 @@
       gap: .3rem .5rem; margin-top: .7rem;
       font-size: .8rem; color: #4C566A;
     }
-    .cv-contact span { display: flex; align-items: center; gap: .35rem; }
+    .cv-contact > span { display: flex; align-items: flex-start; gap: .35rem; }
+    .cv-contact > span > svg { flex-shrink: 0; margin-top: .22em; }
     .cv-contact a { color: #5E81AC; text-decoration: none; }
     .cv-contact a:hover { text-decoration: underline; }
 
@@ -200,7 +201,7 @@
     </span>
     <span>
       <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-      <a href="https://scholar.google.be/citations?user=1L29hLsAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> · h-index 14 · 1,087 citations (OpenAlex)
+      <span><a href="https://scholar.google.be/citations?user=1L29hLsAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> · h-index 14 · 1,087 citations (OpenAlex)</span>
     </span>
   </div>
 </header>
@@ -643,6 +644,7 @@
       <span class="li-year">bilicurve-shiny</span>
       <div>
         <div class="li-body">Bilirubin nomogram app, deployed at UZ Gent NICU · R/Shiny</div>
+        <div class="li-sub"><a href="https://github.com/rmvpaeme/bilicurve-shiny" target="_blank" rel="noopener">github.com/rmvpaeme/bilicurve-shiny</a></div>
       </div>
     </li>
     <li>
@@ -662,10 +664,10 @@
     <div>
       <h3>Awards</h3>
       <ul class="plain-list">
-        <li><strong>Award for Oral Presentation</strong>, Oncopoint, 2019</li>
-        <li><strong>Award for Flash Presentation</strong>, Institut Curie, Paris, 2018</li>
-        <li><strong>Best Poster by Young Investigator</strong>, BeSHG, 2018</li>
-        <li><strong>Award for Storm Session Presentation</strong>, Oncopoint, 2018</li>
+        <li>Award for Oral Presentation, Oncopoint, 2019</li>
+        <li>Award for Flash Presentation, Institut Curie, Paris, 2018</li>
+        <li>Best Poster by Young Investigator, BeSHG, 2018</li>
+        <li>Award for Storm Session Presentation, Oncopoint, 2018</li>
       </ul>
     </div>
     <div>
